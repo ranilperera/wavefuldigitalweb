@@ -1,0 +1,24 @@
+# =====================================================================
+# Waveful Digital Platforms — docker-compose.yml
+# One-command launch: `docker compose up -d`
+# =====================================================================
+
+services:
+  waveful-web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: waveful-site:latest
+    container_name: waveful-web
+    restart: unless-stopped
+    env_file:
+      - .env.local
+    ports:
+      # host:container — change the left side to use a different host port
+      - "8080:3000"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost:3000/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s

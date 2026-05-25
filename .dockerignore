@@ -1,0 +1,13 @@
+# Don't bake the build/dev files into the image
+README.md
+DOCKER.md
+.git
+.gitignore
+.vscode
+.idea
+*.zip
+*.log
+node_modules
+.DS_Store
+Thumbs.db
+docker-compose.yml

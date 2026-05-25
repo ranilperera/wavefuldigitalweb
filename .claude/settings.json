@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(npm view *)",
+      "Bash(npm run *)",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; foreach \\($f in @\\('waveful_logo_dark.png','waveful_logo_light.png','logo.png'\\)\\) { $img = [System.Drawing.Image]::FromFile\\(\\(Join-Path \\(Get-Location\\) \"public\\\\$f\"\\)\\); \"$f`: $\\($img.Width\\) x $\\($img.Height\\)\"; $img.Dispose\\(\\) })",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $src = [System.Drawing.Image]::FromFile\\(\\(Join-Path \\(Get-Location\\) 'public\\\\waveful_logo_dark.png'\\)\\); \"Source: $\\($src.Width\\) x $\\($src.Height\\)\"; $src.Dispose\\(\\))",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $src = [System.Drawing.Image]::FromFile\\(\\(Join-Path \\(Get-Location\\) 'public\\\\waveful_logo_dark.png'\\)\\); $cropX = 400; $cropY = 40; $cropW = 736; $cropH = 736; $bmp = New-Object System.Drawing.Bitmap\\(512, 512\\); $gfx = [System.Drawing.Graphics]::FromImage\\($bmp\\); $gfx.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic; $gfx.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::HighQuality; $gfx.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality; $destRect = New-Object System.Drawing.Rectangle\\(0, 0, 512, 512\\); $srcRect = New-Object System.Drawing.Rectangle\\($cropX, $cropY, $cropW, $cropH\\); $gfx.DrawImage\\($src, $destRect, $srcRect, [System.Drawing.GraphicsUnit]::Pixel\\); $bmp.Save\\(\\(Join-Path \\(Get-Location\\) 'public\\\\logo.png'\\), [System.Drawing.Imaging.ImageFormat]::Png\\); $gfx.Dispose\\(\\); $bmp.Dispose\\(\\); $src.Dispose\\(\\); 'Wrote public\\\\logo.png \\(512x512 favicon crop\\)')",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $src = [System.Drawing.Image]::FromFile\\(\\(Join-Path \\(Get-Location\\) 'public\\\\waveful_logo_dark.png'\\)\\); $cropX = 460; $cropY = 30; $cropW = 600; $cropH = 600; $bmp = New-Object System.Drawing.Bitmap\\(512, 512\\); $gfx = [System.Drawing.Graphics]::FromImage\\($bmp\\); $gfx.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic; $gfx.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::HighQuality; $gfx.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality; $destRect = New-Object System.Drawing.Rectangle\\(0, 0, 512, 512\\); $srcRect = New-Object System.Drawing.Rectangle\\($cropX, $cropY, $cropW, $cropH\\); $gfx.DrawImage\\($src, $destRect, $srcRect, [System.Drawing.GraphicsUnit]::Pixel\\); $bmp.Save\\(\\(Join-Path \\(Get-Location\\) 'public\\\\logo.png'\\), [System.Drawing.Imaging.ImageFormat]::Png\\); $gfx.Dispose\\(\\); $bmp.Dispose\\(\\); $src.Dispose\\(\\); 'Wrote public\\\\logo.png')"
+    ]
+  }
+}
