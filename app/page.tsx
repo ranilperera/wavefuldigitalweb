@@ -662,7 +662,7 @@ export default function HomePage() {
                       <span className="ci">📍</span>
                       <div>
                         <strong>Australian office</strong>
-                        Level 3, 480 Collins Street, Melbourne, VIC 3000
+                         Level 1, 530 Little Collins street, Melbourne, Australia
                       </div>
                     </li>
                     <li>
@@ -676,14 +676,14 @@ export default function HomePage() {
                       <span className="ci">✉️</span>
                       <div>
                         <strong>Email</strong>
-                        <a href="mailto:sales@onsys.com.au">sales@onsys.com.au</a>
+                        <a href="mailto:admin@wavefuldigital.com.au">admin@wavefuldigital.com.au</a>
                       </div>
                     </li>
-                    <li>
+                  <li>
                       <span className="ci">🏢</span>
                       <div>
-                        <strong>Parent company</strong>
-                        Onsys Pty Ltd · ABN 49 602 081 005
+                        <strong>Business name </strong>
+                        Waveful Digital Platforms
                       </div>
                     </li>
                   </ul>
@@ -730,7 +730,7 @@ export default function HomePage() {
             </div>
             <div>
               <h5>Contact</h5>
-              <a href="mailto:sales@onsys.com.au">sales@onsys.com.au</a>
+              <a href="mailto:admin@wavefuldigital.com.au">admin@wavefuldigital.com.au</a>
               <a href="tel:1800431416">1800 431 416</a>
               <span>Melbourne, Australia</span>
             </div>
@@ -740,10 +740,10 @@ export default function HomePage() {
         <div className="footer-base">
           <div className="container">
             <span>
-              © <span id="yr"></span> Waveful Digital Platforms · A business name of Onsys Pty Ltd
+              © <span id="yr"></span> Waveful Digital Platforms  
               · ABN 49 602 081 005
             </span>
-            <span className="footer-tag">The next wave of practical digital innovation.</span>
+            <span className="footer-tag">The next wave of  digital innovation.</span>
           </div>
         </div>
       </footer>

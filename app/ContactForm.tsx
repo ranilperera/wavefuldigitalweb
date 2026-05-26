@@ -69,7 +69,7 @@ export default function ContactForm() {
       )}
       {status === 'error' && (
         <p style={{ color: '#ffb4b4', fontSize: '.9rem' }}>
-          {error || 'Send failed. Please try again or email sales@onsys.com.au.'}
+          {error || 'Send failed. Please try again or email admin@wavefuldigital.com.au.'}
         </p>
       )}
     </form>
